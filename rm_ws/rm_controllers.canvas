@@ -1,0 +1,24 @@
+{
+	"nodes":[
+		{"id":"6ecd683a84525909","x":-298,"y":-53,"width":250,"height":60,"type":"text","text":"robot_state_controller"},
+		{"id":"33bfc7c5ce8cf9d9","type":"text","text":"rm_gimble_controllers","x":-298,"y":73,"width":250,"height":60},
+		{"id":"e7ae413013553694","type":"text","text":"","x":280,"y":103,"width":250,"height":60},
+		{"id":"79731a82d8d9067f","type":"text","text":"rm_controllers","x":30,"y":13,"width":250,"height":60},
+		{"id":"c85702618db57378","type":"text","text":"","x":-640,"y":160,"width":250,"height":60},
+		{"id":"b4815423285a1dd9","x":-440,"y":-53,"width":90,"height":60,"type":"text","text":"流程"},
+		{"id":"f920489e2ab91eee","x":-575,"y":-220,"width":120,"height":50,"type":"text","text":"成员变量"},
+		{"id":"65e5e8ae4271c486","x":-580,"y":-130,"width":90,"height":60,"type":"text","text":"成员\n函数"},
+		{"id":"b0de1ffaa3b076a7","x":-400,"y":-160,"width":94,"height":60,"type":"text","text":"类成员"},
+		{"id":"c7efc98a7420f06b","x":-900,"y":-153,"width":240,"height":107,"type":"text","text":"RobotStateController::update(const ros::Time &time, const ros::Duration& period)"}
+	],
+	"edges":[
+		{"id":"934738e35b0a60c8","fromNode":"33bfc7c5ce8cf9d9","fromSide":"left","toNode":"c85702618db57378","toSide":"right"},
+		{"id":"a599678bad4fcfe7","fromNode":"79731a82d8d9067f","fromSide":"left","toNode":"6ecd683a84525909","toSide":"right"},
+		{"id":"e344dfa6847f5f83","fromNode":"79731a82d8d9067f","fromSide":"left","toNode":"33bfc7c5ce8cf9d9","toSide":"right"},
+		{"id":"e8842fc7e25680c3","fromNode":"6ecd683a84525909","fromSide":"left","toNode":"b0de1ffaa3b076a7","toSide":"right"},
+		{"id":"6bee7a5ef76b60f6","fromNode":"6ecd683a84525909","fromSide":"left","toNode":"b4815423285a1dd9","toSide":"right"},
+		{"id":"bd339fadf89f7dcd","fromNode":"b0de1ffaa3b076a7","fromSide":"left","toNode":"f920489e2ab91eee","toSide":"right"},
+		{"id":"1d5d24b1a00a80ad","fromNode":"b0de1ffaa3b076a7","fromSide":"left","toNode":"65e5e8ae4271c486","toSide":"right"},
+		{"id":"bbffc992a310629a","fromNode":"65e5e8ae4271c486","fromSide":"left","toNode":"c7efc98a7420f06b","toSide":"right"}
+	]
+}
